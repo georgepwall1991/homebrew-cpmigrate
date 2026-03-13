@@ -2,7 +2,7 @@ class Cpmigrate < Formula
   desc "NuGet Central Package Management migration and dependency analysis tool for .NET teams"
   homepage "https://georgepwall1991.github.io/CPMigrate/"
   url "https://github.com/georgepwall1991/CPMigrate/releases/download/v3.3.2/CPMigrate.3.3.2.nupkg"
-  sha256 "310dbe1b1e8df2c3eecd351b6c0d323be443cd5d965eb2064259b015467f879d"
+  sha256 "63d4fc084704875faced0ce79963af93d7a95ffb79cf865571f6575be67bac51"
   license "MIT"
 
   def install
